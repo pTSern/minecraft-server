@@ -1,0 +1,23 @@
+baseAttackSpeed: 1.6
+item:
+  item: golden_sword unbreakable hide_attributes
+  lore:
+  - '&7伤害: &c30❤'
+  - ''
+  - '&7根据你持有的金币数量增加你的力量'
+  - '&7属性，最多可以在拥有 &6500万 &7金币'
+  - '&7时额外获得 &c120 &7力量属性!'
+  - ''
+  - '&6&l传说'
+  displayName: '&6贪婪之剑'
+  recipe: []
+  craftable: false
+fuels: []
+effects:
+- args:
+    stat: strength
+    amount: 0.000024 * %vault_eco_balance_fixed%
+  id: add_stat
+id: midas_sword
+baseDamage: 30
+conditions: []

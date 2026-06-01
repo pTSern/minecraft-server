@@ -1,0 +1,46 @@
+base-damage: 1
+item:
+  item: netherite_hoe hide_attributes
+  lore:
+  - '&7Damage: &c12.5❤'
+  - '&7Attack Speed: &c2.1'
+  - ''
+  - <g:#1e0685>&lECHO SCYTHE BONUS</g:#3b3a3f>
+  - '&8» &#1e068580% Chance to inflict Darkness 4 to'
+  - '&8» &#1e0685your opponent.'
+  - ''
+  - '&1❣ &1Consumes &lTrapped Frequencies'
+  effective-durability: 2048
+  recipe:
+  - ecoitems:primed_echo_gem
+  - ecoitems:primed_echo_gem
+  - ''
+  - stick
+  - ''
+  - ecoitems:primed_echo_gem
+  - stick
+  - ''
+  - ''
+  craftable: true
+  display-name: <g:#1e0685>Echo Scythe</g:#3b3a3f>
+  recipe-give-amount: 1
+effects:
+- args:
+    duration: 1
+    chance: 80
+    level: 4
+    effect: darkness
+    apply_to_player: false
+  id: potion_effect
+  triggers:
+  - melee_attack
+- args:
+    item: ecoitems:trapped_frequency
+  id: remove_item
+  triggers:
+  - melee_attack
+base-attack-speed: 2.1
+conditions:
+- args:
+    item: ecoitems:trapped_frequency
+  id: has_item

@@ -1,0 +1,31 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 127.0.0.1
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1779908551650
+  login: 1779907005586
+money: '0'
+last-account-name: pTSern
+logoutlocation:
+  world: dddf2d9c-1bb1-42d5-8364-fa82c9a49327
+  world-name: world
+  x: 9.039021260636765
+  y: 71.0
+  z: -132.10161213563268
+  yaw: -4.18115234375
+  pitch: 36.375755310058594

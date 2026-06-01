@@ -1,0 +1,21 @@
+base-damage: 0
+item:
+  item: honey_bottle unbreaking:1 hide_enchants hide_attributes
+  lore:
+  - '&6Fuel for the &lStorming Trident'
+  - '&6Used when using the weapon'
+  display-name: <g:#00ffff>Storm in a Bottle</g:#f5ff6b>
+  recipe:
+  - ''
+  - ''
+  - ''
+  - ''
+  - lightning_rod
+  - glass_bottle
+  - ''
+  - ''
+  - ''
+  craftable: true
+effects: []
+base-attack-speed: 1
+conditions: []

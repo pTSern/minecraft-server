@@ -1,0 +1,39 @@
+item:
+  item: enchanted_book HIDE_ENCHANTS unbreaking:1
+  lore:
+  - '&7This book will teleport'
+  - '&7you to spawn without delay'
+  - ''
+  - '&7Actavate with &9Sneak'
+  - '&7Consumed when used'
+  - ''
+  - '&f&lCOMMON BOOK'
+  displayName: '&fBook of Teleportation'
+  recipe:
+  - ecoitems:enchanted_diamond 1
+  - ecoitems:enchanted_diamond 1
+  - ecoitems:enchanted_diamond 1
+  - ''
+  - stick
+  - ''
+  - ''
+  - stick
+  - ''
+  craftable: false
+  effectiveDurability: 4096
+baseAttackSpeed: 1
+fuels: []
+effects:
+- args:
+    as_op: true
+    command: spawn
+  id: run_player_command
+  triggers:
+  - toggle_sneak
+- args:
+    amount: 1
+  id: consume_held_item
+  triggers:
+  - toggle_sneak
+baseDamage: 1
+conditions: []

@@ -1,0 +1,44 @@
+base-damage: 11.5
+item:
+  item: trident hide_attributes
+  lore:
+  - '&7Damage: &c11.5❤'
+  - '&7Attack Speed: &c2.5'
+  - ''
+  - <g:#f5ff6b>&lSTORMING TRIDENT BONUS</g:#00ffff>
+  - '&8» &#00ffffStrikes lightning wherever the'
+  - '&#00fffftrident lands, regardless'
+  - '&#00ffffof the weather'
+  - ''
+  - '&6Consumes &lStorm in a Bottles'
+  effective-durability: 1024
+  recipe:
+  - lightning_rod
+  - lightning_rod
+  - lightning_rod
+  - ''
+  - trident
+  - ''
+  - ''
+  - copper_ingot
+  - ''
+  craftable: true
+  display-name: <g:#f5ff6b>Storming Trident</g:#00ffff>
+  recipe-give-amount: 1
+effects:
+- args:
+    amount: 5
+  id: strike_lightning
+  triggers:
+  - projectile_hit
+- args:
+    item: ecoitems:storm_in_a_bottle
+  id: remove_item
+  triggers:
+  - projectile_hit
+base-attack-speed: 2.5
+conditions:
+- id: has_item
+  args:
+    item: ecoitems:storm_in_a_bottle
+  

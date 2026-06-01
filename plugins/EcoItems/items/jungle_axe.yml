@@ -1,0 +1,26 @@
+item:
+  item: iron_axe lumberjack:1 hide_enchants hide_attributes
+  lore:
+  - '&7A powerfull Iron Axe that may'
+  - '&7break multiple logs in a single'
+  - '&7hit!'
+  - ''
+  - '&a&lUNCOMMON AXE'
+  displayName: '&aJungle Axe'
+  recipe:
+  - ecoitems:enchanted_diamond 1
+  - ecoitems:enchanted_diamond 1
+  - ecoitems:enchanted_diamond 1
+  - ''
+  - stick
+  - ''
+  - ''
+  - stick
+  - ''
+  craftable: false
+  effectiveDurability: 2045
+baseAttackSpeed: 1.0
+fuels: []
+effects: []
+baseDamage: 5
+conditions: []

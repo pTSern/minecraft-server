@@ -1,0 +1,32 @@
+base-damage: 10
+item:
+  item: blaze_rod hide_attributes
+  lore:
+  - '&7Damage: &c10❤'
+  - '&7Attack Speed: &c1.5'
+  - ''
+  - <g:#FF512F>&lINFERNAL SPEAR BONUS</g:#F09819>
+  - '&8» &#FF512FDeal 50% more damage in the nether'
+  display-name: <g:#FF512F>Infernal Spear</g:#F09819>
+  recipe:
+  - ''
+  - wither_skeleton_skull 16
+  - ''
+  - ''
+  - iron_ingot 16
+  - ''
+  - ''
+  - blaze_rod 16
+  - ''
+  craftable: true
+effects:
+- args:
+    multiplier: 1.5
+  id: damage_multiplier
+  triggers:
+  - melee_attack
+base-attack-speed: 1.5
+conditions:
+- args:
+    world: world_the_nether
+  id: in_world

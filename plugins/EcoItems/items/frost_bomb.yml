@@ -1,0 +1,29 @@
+base-damage: 12
+item:
+  item: snowball hide_attributes
+  lore:
+  - '&bThrow at a player/mob to'
+  - '&bfreeze them in place and act'
+  - '&bas if they were frozen for 50 ticks'
+  effective-durability: 1024
+  recipe:
+  - ''
+  - ecoitems:mithril 2
+  - ''
+  - ''
+  - ecoitems:mithril 2
+  - ''
+  - ''
+  - stick
+  - ''
+  craftable: true
+  display-name: <g:#46A0FF>Frost Bomb</g:#00CDE1>
+  recipe-give-amount: 1
+effects:
+- args:
+    multiplier: 150
+  id: damage_multiplier
+  triggers:
+  - melee_attack
+base-attack-speed: 1.5
+conditions: []

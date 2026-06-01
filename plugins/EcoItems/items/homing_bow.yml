@@ -1,0 +1,26 @@
+item:
+  item: bow hide_attributes unbreakable infinity:1 tripleshot:1 power:5 telekinesis:1 thor:100
+  effective-durability: 1920
+  display-name: "<gradient:#67B26F>Homing Bow</gradient:#4ca2cd>"
+  lore: []
+  craftable: false
+  recipe: []
+
+base-damage: 1
+base-attack-speed: 4
+
+effects:
+  - id: clear_invulnerability
+    triggers:
+      - bow_attack
+  - id: piercing
+    args:
+      level: 5
+    triggers:
+      - projectile_launch
+  - id: homing
+    args:
+      distance: 10
+    triggers:
+      - projectile_launch
+conditions: [ ]

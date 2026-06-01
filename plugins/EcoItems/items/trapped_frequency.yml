@@ -1,0 +1,22 @@
+base-damage: 0
+item:
+  item: player_head texture:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjg4MTMwOTI1NmEwNjQxMzVjMDlkNDhiNzM4ODgxYzcwMmU5Y2RjMTMwNjJkYzk5MjdjZWM0ZWM0ZmU1ZWQ3YiJ9fX0=
+  lore:
+  - '&5Fuel for the <g:#1e0685>Echo Scythe</g:#3b3a3f>'
+  - '&5Consumed while using the weapon'
+  recipe:
+  - ''
+  - echo_shard
+  - ''
+  - ''
+  - amethyst_shard
+  - ''
+  - echo_shard
+  - ''
+  - echo_shard
+  craftable: true
+  display-name: <g:#3b3a3f>Trapped Frequency</g:#1e0685>
+  recipe-give-amount: 4
+effects: []
+base-attack-speed: 1
+conditions: []

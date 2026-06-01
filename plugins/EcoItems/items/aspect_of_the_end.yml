@@ -1,0 +1,59 @@
+item:
+  item: diamond_sword UNBREAKABLE hide_unbreakable hide_attributes
+  display-name: "&9Aspect of the End"
+  lore:
+    - "&7Damage: &c+100"
+    - "&7Strength: &c+100"
+    - ""
+    - "&6Ability: Instant Transmission &e&lRIGHT CLICK"
+    - "&7Teleport &a8 blocks &7ahead of"
+    - "&7you and gain &a+50 %ecoskills_speed_name%"
+    - "&7for &a3 &7seconds."
+    - "&8Mana Cost: &350"
+    - ""
+    - "&9&lRARE SWORD"
+  craftable: false
+  recipe:
+    - ""
+    - ""
+    - ecoitem:enchanted_diamond
+    - ""
+    - stick
+    - ecoitem:enchanted_diamond
+    - stick
+    - ""
+    - ""
+slot: mainhand
+baseDamage: 100
+
+effects:
+  - id: add_stat
+    args:
+      stat: strength
+      amount: 100
+
+  - effects:
+      - id: transmission
+        args:
+          distance: 8
+
+      - id: play_sound
+        args:
+          sound: entity_enderman_teleport
+          pitch: 1.2
+          volume: 1
+      
+      - id: add_stat_temporarily
+        args:
+          stat: speed
+          amount: 50
+          duration: 60
+
+    args:
+      price:
+        value: 50
+        type: mana
+      send_cooldown_message: true
+    triggers:
+      - alt_click
+conditions: [ ]

@@ -1,0 +1,45 @@
+base-damage: 12
+item:
+  item: netherite_sword hide_attributes
+  lore:
+  - '&7Damage: &c12❤'
+  - '&7Attack Speed: &c2.0'
+  - ''
+  - <g:#870000>&lREAPER SCYTHE BONUS</g:#7a2828>
+  - '&8» &#87000025% chance to bleed enemies'
+  - ''
+  - '&4❣ &cMust be on full health for bonus'
+  - '&4❣ &cConsumes <g:#870000>Reaper Souls</g:#7a2828>'
+  display-name: <g:#870000>Reaper Scythe</g:#7a2828>
+  recipe:
+  - nether_star
+  - netherite_sword
+  - nether_star
+  - netherite_sword
+  - golden_hoe
+  - netherite_sword
+  - nether_star
+  - netherite_sword
+  - nether_star
+  craftable: true
+effects:
+- effects:
+  - args:
+      damage: 2
+      amount: 5
+      chance: 25
+      interval: 10
+    id: bleed
+  - args:
+      item: ecoitems:reaper_soul
+    id: remove_item
+  triggers:
+  - melee_attack
+base-attack-speed: 2.0
+conditions:
+- args:
+    percent: 98
+  id: above_health_percent
+- args:
+    item: ecoitems:reaper_soul
+  id: has_item

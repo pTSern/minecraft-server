@@ -1,0 +1,40 @@
+item:
+  item: iron_sword hide_attributes
+  lore:
+  - '&7Damage: &c+30'
+  - ''
+  - ''
+  - '&7Deals &a+100% damage to'
+  - '&7Spiders, Cave Spiders,'
+  - '&7and Silver Fish'
+  - ''
+  - '&8This item can be reforged!'
+  - '&f&lCOMMON SWORD'
+  displayName: '&fSpider Sword'
+  recipe:
+  - ecoitems:enchanted_diamond 1
+  - ecoitems:enchanted_diamond 1
+  - ecoitems:enchanted_diamond 1
+  - ''
+  - stick
+  - ''
+  - ''
+  - stick
+  - ''
+  craftable: false
+  effectiveDurability: 4096
+baseAttackSpeed: 1.0
+fuels: []
+effects:
+- args:
+    multiplier: 2.0
+  id: damage_multiplier
+  filters:
+    entities:
+    - spider
+    - cave_spider
+    - silverfish
+  triggers:
+  - melee_attack
+baseDamage: 6
+conditions: []

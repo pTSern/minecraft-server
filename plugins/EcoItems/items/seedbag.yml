@@ -1,0 +1,73 @@
+item:
+  item: player_head unbreaking:1 hide_enchants
+  lore:
+  - <gradient:#A9A9A9>Gives you a random assortment of seeds.</gradient:#A9A9A9>
+  displayName: <gradient:#56C628>Seed Bag</gradient:#40AC42>
+baseAttackSpeed: 1
+fuels: []
+effects:
+- args:
+    amount: 1
+  id: consume_held_item
+  triggers:
+  - alt_click
+- args:
+    item: wheat_seeds 4
+  mutators:
+  - id: location_to_player
+  id: drop_item
+  triggers:
+  - alt_click
+- args:
+    item: pumpkin_seeds 4
+  mutators:
+  - id: location_to_player
+  id: drop_item
+  triggers:
+  - alt_click
+- args:
+    item: melon_seeds 4
+  mutators:
+  - id: location_to_player
+  id: drop_item
+  triggers:
+  - alt_click
+- args:
+    item: beetroot_seeds 4
+  mutators:
+  - id: location_to_player
+  id: drop_item
+  triggers:
+  - alt_click
+- args:
+    item: carrot 4
+  mutators:
+  - id: location_to_player
+  id: drop_item
+  triggers:
+  - alt_click
+- args:
+    item: potato 4
+  mutators:
+  - id: location_to_player
+  id: drop_item
+  triggers:
+  - alt_click
+- args:
+    item: poisonous_potato 1
+  mutators:
+  - id: location_to_player
+  id: drop_item
+  triggers:
+  - alt_click
+- args:
+    item: stone_hoe unbreaking:3 replenish:1 green_thumb:2 wisdom:3 efficiency:3 name:"Ol'
+      Seedy" reforge:gentle
+    chance: 20
+  mutators:
+  - id: location_to_player
+  id: drop_item
+  triggers:
+  - alt_click
+baseDamage: 1
+conditions: []

@@ -1,0 +1,55 @@
+base-damage: 11
+item:
+  item: netherite_sword hide_attributes
+  lore:
+  - '&7Damage: &c11❤'
+  - '&7Attack Speed: &c1.7'
+  - ''
+  - '<g:#d4c711>ULTIMATE: ROYAL SPLIT</g:#393e45>'
+  - '&8» &#d4c711Bleeds entities in front of you'
+  effective-durability: 2048
+  recipe:
+  - netherite_ingot
+  - gold_ingot
+  - netherite_ingot
+  - ''
+  - ecoitems:ultimate_core
+  - ''
+  - ''
+  - stick
+  - ''
+  craftable: true
+  display-name: <g:#d4c711>Kingsman</g:#393e45>
+  recipe-give-amount: 1
+effects:
+- args:
+    effects:
+    - args:
+        damage: 7
+        amount: 15
+        interval: 7
+      id: bleed
+    shape: scan_in_front
+    cooldown: 0
+    radius: 5
+    max_distance: 10
+  id: aoe
+  triggers:
+  - alt_click
+- args:
+    cooldown: 0
+    item: ecoitems:ultimate_core
+  id: remove_item
+  triggers:
+  - alt_click
+- args:
+    cooldown: 0
+    message: '%player% just triggered <g:#d4c711>Royal Split</g:#393e45>!'
+  id: broadcast
+  triggers:
+  - alt_click
+base-attack-speed: 1.7
+conditions:
+- id: has_item
+  args:
+    item: ecoitems:ultimate_core

@@ -1,0 +1,49 @@
+# File: plugins/EcoItems/items/stormcaller_trident.yml
+
+item:
+  item: trident unbreaking:1
+  display-name: "&3Stormcaller Trident"
+
+# Sets the raw base damage before any multipliers
+base-damage: 15
+
+effects:
+  # =========================================================
+  # MECHANIC 1: THE FUEL-CONSUMING LIGHTNING STRIKE
+  # =========================================================
+  - id: run_chain
+    triggers:
+      - trident_hit
+    args:
+      chain:
+        - id: run_command
+          args:
+            command: "ecoitems take %player_name% lightning_shard 1"
+            as_console: true
+        - id: strike_lightning
+
+  # =========================================================
+  # MECHANIC 2: THE DYNAMIC CRITICAL STRIKE
+  # =========================================================
+  - id: run_chain
+    triggers:
+      - melee_attack
+      - trident_hit
+    filters:
+      - id: chance
+        args:
+          chance: "(15 * %ecoskills_strength%) / 10"
+    args:
+      chain:
+        - id: damage_multiplier
+          args:
+            multiplier: "(%ecoskills_strength% * 0.5) + 0.5"
+            
+        # Visual & Audio Feedback
+        - id: spawn_particle
+          args:
+            particle: CRIT_MAGIC
+            amount: 25
+        - id: send_actionbar
+          args:
+            message: "&c&l⚔ CRITICAL STRIKE! ⚔"

@@ -1,0 +1,10 @@
+# For internal storage use only, do not modify.
+
+legacy-data-migrated: true
+previous-handler: yaml
+player:
+  00000000-0000-0000-0000-000000000000:
+    eco:local_server_id: 8e46f240-1b3a-4cbd-b1fb-605e7079b15b
+  03d54e1b-b670-417a-8468-fbe02c4da59a:
+    eco:player_display_name: pTSern
+

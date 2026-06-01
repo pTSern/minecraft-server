@@ -1,0 +1,14 @@
+cache/
+logs/
+libraries/
+versions/
+.console_history
+banned-ips.json
+banned-players.json
+eula.txt
+ops.json
+usercache.json
+version_history.json
+whitelist.json
+plugins/__temps/
+world/

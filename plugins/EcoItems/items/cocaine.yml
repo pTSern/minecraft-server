@@ -1,0 +1,58 @@
+item:
+  item: sugar unbreaking:1 hide_enchants
+  lore:
+  - <gradient:#56C628>&lCocaine</gradient:#40AC42>
+  - '&#56C628• &7Glowing'
+  - '&#56C628• &7Levitation'
+  - '&#56C628• &7Night Vision'
+  - ''
+  - '&7[<gradient:#56C628>Right-Click to consume</gradient:#40AC42>&7]'
+  displayName: '&7« <gradient:#56C628>&lCocaine</gradient:#40AC42> &7»'
+  recipe:
+  - ''
+  - ''
+  - ''
+  - ''
+  - sugar
+  - ''
+  - ''
+  - redstone_torch
+  - ''
+  craftable: true
+effects:
+- args:
+    amount: 1
+  id: consume_held_item
+  triggers:
+  - alt_click
+- args:
+    duration: 580
+    level: 2
+    effect: GLOWING
+    apply_to_player: true
+  id: potion_effect
+  triggers:
+  - alt_click
+- args:
+    duration: 580
+    level: 5
+    effect: jump_boost
+    apply_to_player: true
+  id: potion_effect
+  triggers:
+  - alt_click
+- args:
+    duration: 580
+    level: 5
+    effect: speed
+    apply_to_player: true
+  id: potion_effect
+  triggers:
+  - alt_click
+- args:
+    message: '&7» I''m getting high now.'
+  id: send_message
+  triggers:
+  - alt_click
+fuels: []
+conditions: []

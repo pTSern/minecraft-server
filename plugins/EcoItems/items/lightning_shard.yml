@@ -1,0 +1,7 @@
+# File: plugins/EcoItems/items/lightning_shard.yml
+item:
+  name: "&bLightning Shard"
+  item: AMETHYST_SHARD
+  glow: true # Makes it look magical in the inventory
+  lore:
+    - "&7Fuel for the Stormcaller Trident."
